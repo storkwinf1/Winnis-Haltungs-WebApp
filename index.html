@@ -691,6 +691,129 @@ header > hr{
     input[type="range"]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:20px;height:20px;border-radius:50%;background:#111;border:2px solid #fff;box-shadow:0 2px 5px rgba(0,0,0,.3)}
     input[type="range"]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#111;border:2px solid #fff;box-shadow:0 2px 5px rgba(0,0,0,.3)}
 
+
+
+	
+/* ==========================================
+   WINNI - DESIGN DER DREI SCHIEBEREGLER
+   ========================================== */
+
+/* Gemeinsame Kartengestaltung */
+
+.grid > .card:has(#ideal),
+.grid > .card:has(#real),
+.grid > .card:has(#ruck) {
+    border-radius: 24px;
+    padding: 18px 20px 22px;
+    border: 1px solid #dce7ed;
+    box-shadow: 0 12px 30px rgba(23,50,77,0.08);
+    min-height: 300px;
+}
+
+/* IDEAL - BLAU */
+
+.grid > .card:has(#ideal) {
+    border-top: 6px solid #2563eb;
+    background: linear-gradient(
+        180deg,
+        #f1f6ff 0%,
+        #ffffff 75%
+    );
+}
+/* REALITÄT - ORANGE */
+
+.grid > .card:has(#real) {
+    border-top: 6px solid #d97706;
+    background: linear-gradient(
+        180deg,
+        #fff7eb 0%,
+        #ffffff 75%
+    );
+}
+/* RÜCKGRAT - GRÜN */
+
+.grid > .card:has(#ruck) {
+    border-top: 6px solid #15803d;
+    background: linear-gradient(
+        180deg,
+        #eff9f2 0%,
+        #ffffff 75%
+    );
+}
+/* Überschriften */
+
+.grid > .card:has(input[type="range"]) label {
+    font-size: 23px;
+    font-weight: 500;
+    color: #17324d;
+}
+/* Zahlenanzeige */
+
+.grid > .card:has(input[type="range"]) .pill {
+    background: #e8f1f8;
+    color: #17324d;
+    font-size: 22px;
+    font-weight: 800;
+    border-radius: 50px;
+    padding: 5px 12px;
+}
+/* Beschreibungskästen */
+
+.grid > .card:has(input[type="range"]) .info {
+    background: #f3f7fa;
+    border: 1px solid #dce7ed;
+    border-radius: 15px;
+    padding: 12px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #17324d;
+}
+/* Schieberegler */
+#ideal,
+#real,
+#ruck {
+    height: 17px;
+    border-radius: 999px;
+    margin-top: 10px;
+    margin-bottom: 8px;
+}
+/* Farbige Reglerknöpfe */
+#ideal::-webkit-slider-thumb {
+    background: #2563eb;
+}
+#real::-webkit-slider-thumb {
+    background: #d97706;
+}
+#ruck::-webkit-slider-thumb {
+    background: #15803d;
+}
+/* Firefox */
+#ideal::-moz-range-thumb {
+    background: #2563eb;
+}
+
+#real::-moz-range-thumb {
+    background: #d97706;
+}
+#ruck::-moz-range-thumb {
+    background: #15803d;
+}
+/* Smartphone */
+
+@media (max-width: 640px) {
+
+    .grid > .card:has(#ideal),
+    .grid > .card:has(#real),
+    .grid > .card:has(#ruck) {
+        min-height: auto;
+        padding: 20px;
+    }
+}
+
+
+
+
+
     /* PRINT / PDF */
     @media print{
       body{background:#fff}
